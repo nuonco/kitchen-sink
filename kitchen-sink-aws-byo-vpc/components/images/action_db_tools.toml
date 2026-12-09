@@ -3,11 +3,9 @@ name     = "action_db_tools"
 type     = "container_image"
 var_name = "action_db_tools"
 
-[aws_ecr]
-image_url    = "949309607565.dkr.ecr.us-west-2.amazonaws.com/kitchen-sink-components"
+[public]
+image_url = "public.ecr.aws/p7e3r5y0/kitchen-sink-action-db-tools"
 tag = "1.0.1"
-region       = "us-west-2"
-iam_role_arn = "arn:aws:iam::949309607565:role/kitchen-sink-ecr-access"
 
 [verification]
 require_signature = true
